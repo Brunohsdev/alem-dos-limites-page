@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/LogoAlem.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>ALÉM DOS LIMITES</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<div id="loading" class="loading">
+    <div class="spinner"></div>
+</div>
+<body>
+    <header class="style-universal">
+        
+        <a href="#">
+            <img class="logo" src="images/LogoAlem.ico" alt="Logo do projeto além dos limites">
+        </a>
+       <!-- Troca o nav por: -->
+       <p class="inicio">Além dos limites</p>
+
+        <button class="btn btn-muda">Modo Dark</button>
+
+        <!-- Troca o nav por: -->
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+        <nav id="menu">
+        <a href="#" class="inicio">
+            <img class="logo" src="images/LogoAlem.ico" alt="Logo do projeto além dos limites">
+        </a>
+         <button class="btn btn-muda inicio">Modo Dark</button>
+         </nav>
+    </header>
+
+    <!-- <section class="carrousel">
+
+    </section> -->
+
+
+    <section class="inicial">
+        <img src="images/BYinitial.png" alt=" Imagem com a descrição beyond the limits" class="imgStart">
+        <div class="text-inicial">
+
+            <h1 id="titulo" class="h1-inicial animated-text">  </h1>
+            
+            <p class="p-inicial">Descubra as histórias de quem venceu o impossível e redefiniu o significado de grandeza.</p>
+        </div>
+        </section>
+    <section class="inspirations">
+       <!-- section que vai ser inseridas os cards -->
+    </section>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">
+                &times;
+            </span>
+            <div class="modal-header">
+                <img id="imgModal" src="" alt="" class="">
+                <div class="text_modal">
+                    <h2 id="titleModal">Título do modal</h2>
+                    <p id="profissaoModal"></p>
+                </div>
+            </div>
+            <p id="fraseModal" class="frase-destaque"></p>
+
+            <div class="modal-body">
+                <h3>Biografia</h3>
+                <p id="biografiaModal"></p>
+                <h3>Principais Conquistas</h3>
+                <ul id="conquistasModal"></ul>
+
+                <h3>Assista</h3>
+                <div id="videoContainer"></div>
+            </div>
+        </div>
+        
+    </div>
+
+    <footer class="style-universal">
+        <div class="socials-media">
+            <img class="logo" src="images/LogoAlem.ico" alt="">
+            <h2>Para ver mais sobre o meu trabalho</h2>
+           
+                 <a href="https://github.com/Brunohsdev" target="_blank" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/seuuser" target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+        </div>
+        <div class="texto-footer">
+           <p>© 2026 Além dos limites. 
+            Código licenciado sob a MIT License.
+            </p>
+            <p>
+            Projeto independente, sem fins lucrativos.</p>
+        </div>
+        
+        <div class="vazio"></div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
